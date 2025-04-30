@@ -1,0 +1,14 @@
+{
+    "domain": "hass_config_editor",
+    "name": "Configuration.yaml 编辑器",
+    "codeowners": [
+        "@HassBox"
+    ],
+    "config_flow": true,
+    "dependencies": [
+        "frontend"
+    ],
+    "documentation": "https://hassbox.cn",
+    "iot_class": "cloud_polling",
+    "version": "0.0.1"
+}
