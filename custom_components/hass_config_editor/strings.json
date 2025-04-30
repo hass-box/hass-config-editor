@@ -1,0 +1,19 @@
+{
+  "title": "Configuration.yaml 编辑器",
+  "config": {
+    "abort": {
+      "single_instance_allowed": "该集成已经配置过了，且只能配置一次。若要重新配置，请先删除旧集成。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configuration.yaml 编辑器",
+        "data": {
+          "panel_icon": "侧边栏入口图标",
+          "panel_name": "侧边栏入口名称"
+        }
+      }
+    }
+  }
+}
